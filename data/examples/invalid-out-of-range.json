@@ -1,0 +1,10 @@
+{
+  "assetId": "asset-003",
+  "timestamp": "2025-01-01T12:00:00Z",
+  "bbox": {
+    "minLat": -200,
+    "minLon": 10,
+    "maxLat": 95,
+    "maxLon": 20
+  }
+}

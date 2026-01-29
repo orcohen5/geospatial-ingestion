@@ -1,0 +1,19 @@
+{
+  "name": "geospatial-ingestion",
+  "private": true,
+  "workspaces": [
+    "backend/api",
+    "backend/worker",
+    "backend/watcher",
+    "backend/shared",
+    "ui/app"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --workspace backend/shared && npm run build --workspace backend/api && npm run build --workspace backend/worker && npm run build --workspace backend/watcher && npm run build --workspace ui/app",
+    "start": "npm run start --workspace backend/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

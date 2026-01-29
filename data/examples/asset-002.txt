@@ -1,0 +1,8 @@
+assetId=asset-002
+timestamp=2025-01-01T12:10:00Z
+minLat=31.7
+minLon=35.1
+maxLat=31.9
+maxLon=35.4
+resolution=1.0
+source=sensor-B

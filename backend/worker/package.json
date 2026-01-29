@@ -1,0 +1,21 @@
+{
+  "name": "@geospatial/worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/worker.js",
+  "scripts": {
+    "dev": "node ../../scripts/dev.mjs",
+    "dev:watch": "npm --prefix ../shared run build && tsx watch src/worker.ts",
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.json",
+    "start": "node dist/worker.js"
+  },
+  "dependencies": {
+    "@geospatial/shared": "1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}

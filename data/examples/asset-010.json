@@ -1,0 +1,12 @@
+{
+  "assetId": "asset-010",
+  "timestamp": "2025-02-15T08:30:00Z",
+  "bbox": {
+    "minLat": 40.7124,
+    "minLon": -74.0063,
+    "maxLat": 40.7324,
+    "maxLon": -73.9863
+  },
+  "resolution": 0.25,
+  "source": "sensor-C"
+}
